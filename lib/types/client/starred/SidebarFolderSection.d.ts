@@ -4,6 +4,7 @@ import type { NS } from '../locales.ts';
 export interface SidebarFolderSectionProps {
     readonly wide: boolean;
     readonly enabled: boolean;
+    readonly hideStarredFromNativeList: boolean;
     readonly dark: boolean;
     readonly currentSessionId: string | undefined;
     readonly openSession: (sessionId: string) => void;
@@ -15,4 +16,4 @@ export interface SidebarFolderSectionProps {
  * @param props - 侧栏宽态、开关、主题与导航。
  * @returns portal 到工作区槽位前的区块；不展示时 null。
  */
-export declare function SidebarFolderSection({ wide, enabled, dark, currentSessionId, openSession, resolveSessionTitle, t, }: SidebarFolderSectionProps): import("react").ReactPortal | null;
+export declare function SidebarFolderSection({ wide, enabled, hideStarredFromNativeList, dark, currentSessionId, openSession, resolveSessionTitle, t, }: SidebarFolderSectionProps): import("react").ReactPortal | null;

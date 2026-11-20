@@ -12,6 +12,7 @@ export interface TooltipOptions {
     readonly hideDelay?: number;
     readonly gap?: number;
     readonly noArrow?: boolean;
+    readonly theme?: 'inverse';
     /** 尺寸档位（控制内边距与字号），缺省 medium 即原始样式。 */
     readonly size?: 'small' | 'medium' | 'large';
     /**

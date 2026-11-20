@@ -1,6 +1,6 @@
 {
   "name": "dsh-timeline",
-  "description": "DeepSeek Harness (DSH) plugin: timeline navigation, starred folders, conversation export, prompt library, and quick notes in one. [Evelyn 改：时间轴按 DOM 可见性过滤，已删除的行不再进时间轴]",
+  "description": "DeepSeek Harness (DSH) plugin: timeline navigation, starred folders, conversation export, prompt library, and quick notes in one. [Evelyn 改：时间轴按 DOM 可见性过滤，已删除的行不再进时间轴；等待与完成提醒全家桶；时间轴条背景色]",
   "version": "9999.9.9",
   "keywords": [
     "dsh",
@@ -106,9 +106,11 @@
     "lib/client.js",
     "lib/client.js.map",
     "lib/types/**/*.d.ts",
+    "src/client/conversationExport/vendor/LICENSE",
     "cordis.patch.yml"
   ],
   "dependencies": {
     "temml": "^0.13.4"
   }
 }
+

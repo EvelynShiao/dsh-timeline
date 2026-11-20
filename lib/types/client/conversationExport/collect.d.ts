@@ -20,6 +20,8 @@ export type AttachmentResolver = (attachmentId: string) => Promise<ResolvedAttac
 export interface CollectOptions {
     readonly onProgress?: (count: number) => void;
     readonly shouldCancel?: () => boolean;
+    readonly selectedKeys?: ReadonlySet<string>;
+    readonly imageEncoding?: 'data' | 'blob';
 }
 /**
  * 从会话快照采集全部轮次（原 collectAllTurns 的 DSH 等价实现）。
@@ -29,7 +31,8 @@ export interface CollectOptions {
  * @param options - 进度与取消回调。
  * @returns 轮次数组（用户消息为界，其后的助手消息并入该轮）。
  */
-export declare function collectAllTurns(chatOrder: readonly string[], nodes: ChatNodeStore, resolveAttachment: AttachmentResolver, options?: CollectOptions): Promise<ExportTurn[]>;
+export declare function collectAllTurns(chatOrder: readonly string[], nodes: ChatNodeStore, resolveAttachment: AttachmentResolver | null, options?: CollectOptions): Promise<ExportTurn[]>;
+export declare function releaseExportImages(turns: readonly ExportTurn[]): void;
 /**
  * 公式定界符归一化：\[...\] 与 $$...$$ 统一为独占行的 $$ 围栏，\(...\) → $...$。
  * DeepSeek 回复与 dsh 渲染层同时支持 $ 系与 TeX 系定界符，而下游导出器

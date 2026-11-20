@@ -2,6 +2,7 @@
 export interface NavigationOptions {
     /** 可信跟随时长（默认 USER_WINDOW）。 */
     readonly durationMs?: number;
+    readonly scrollContainer?: HTMLElement;
 }
 declare class ScrollAnchor {
     private pinning;

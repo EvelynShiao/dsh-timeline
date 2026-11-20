@@ -23,6 +23,10 @@ export type MarkdownBlock = {
 } | {
     kind: 'formula';
     latex: string;
+} | {
+    kind: 'table';
+    headers: string[];
+    rows: string[][];
 };
 export declare class CEPngExporter {
     private readonly PAGE_WIDTH;
@@ -51,6 +55,7 @@ export declare class CEPngExporter {
     private buildHeader;
     private fillThemeBackground;
     private buildBodyOps;
+    private markdownImageEntries;
     private spacerOp;
     /** 给内容块 op 附加左侧「Q / A」圆形标记（原 _withRoleMarker）。 */
     private withRoleMarker;
@@ -68,6 +73,7 @@ export declare class CEPngExporter {
     /** 行内混排布局：文本按字符换行，公式作为整体盒子换行（原 _layoutInline）。 */
     private layoutInline;
     private markdownBlockOp;
+    private tableOp;
     private formulaBlockOp;
     private paintCenteredText;
     private headingOp;

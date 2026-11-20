@@ -20,6 +20,8 @@ export interface ToastOptions {
     readonly icon?: string;
     readonly gap?: number;
     readonly className?: string;
+    /** 保留消息换行，并将提示限制在视口宽度内。 */
+    readonly multiline?: boolean;
     /** 内置图标类型（check 为 SVG 对勾，优先于 icon）。 */
     readonly iconType?: 'check';
     /** 跳过默认视觉样式，由 CSS 类接管（AI 完成胶囊用）。 */

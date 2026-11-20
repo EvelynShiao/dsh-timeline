@@ -32,6 +32,8 @@ export declare function applyMinGap(positions: readonly number[], minTop: number
 export interface TimelineGeometry {
     readonly contentHeight: number;
     readonly compact: boolean;
+    readonly gap: number;
+    readonly yPositions: readonly number[];
     readonly dotNs: readonly number[];
 }
 /**
@@ -82,4 +84,4 @@ export declare function easeInOutQuad(t: number, b: number, c: number, d: number
  * @param scrollContainer - 滚动容器。
  * @param targetElement - 目标消息元素。
  */
-export declare function smoothScrollTo(scrollContainer: HTMLElement, targetElement: HTMLElement): void;
+export declare function smoothScrollTo(scrollContainer: HTMLElement, targetElement: HTMLElement, signal: AbortSignal, isCurrent: () => boolean): Promise<boolean>;

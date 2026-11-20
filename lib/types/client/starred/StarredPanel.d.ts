@@ -2,7 +2,7 @@ import type { PropsLocale, PropsRuntime } from '@deepseek-ai/dsh-client-ui-slots
 import type { NS } from '../locales.ts';
 /** 注入面（activate 时由 ctx 提供）。 */
 export interface StarredPanelInject {
-    /** 打开指定会话（ctx.sessions.open）。 */
+    /** 在主视图中打开指定会话。 */
     readonly openSession: (sessionId: string) => void;
 }
 /** 完整 props：侧栏脚槽位 + 注入面 + 词典。 */

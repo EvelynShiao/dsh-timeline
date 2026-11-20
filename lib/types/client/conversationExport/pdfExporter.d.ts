@@ -10,7 +10,7 @@ export declare class CEPdfExporter {
      * @param texts - 文案面。
      * @param markdownParser - 复用其 parseMarkdownBlocks。
      */
-    export(job: ExportJob, themeId: string, texts: CeTexts, markdownParser?: CEPngExporter): Promise<void>;
+    export(job: ExportJob, themeId: string, texts: CeTexts, markdownParser?: CEPngExporter, signal?: AbortSignal): Promise<void>;
     private buildHtml;
     private css;
     private turnHtml;

@@ -133,7 +133,5 @@ export declare const pendingNavigateStore: {
     subscribe: (listener: () => void) => (() => void);
     get: () => PendingNavigate | null;
     set(target: PendingNavigate | null): void;
-    /** 消费并清除（匹配 sessionId 时返回 nodeKey）。 */
-    consume(sessionId: string): string | null;
 };
 export {};

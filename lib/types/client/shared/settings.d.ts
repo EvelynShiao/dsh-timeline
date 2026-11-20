@@ -18,6 +18,14 @@ export interface PluginSettings {
     readonly activeColorId: string;
     /** 对话导出开关（原 conversationExportPlatformSettings[id] !== false，默认开）。 */
     readonly conversationExportEnabled: boolean;
+    readonly messageScreenshotEnabled: boolean;
+    readonly screenshotScale: number;
+    readonly exportOptions?: {
+        readonly formatId: string;
+        readonly themeId: string;
+        readonly showTime: boolean;
+        readonly showConversationTime: boolean;
+    };
     /** 消息旁时间标签开关（原 chatTimeLabelEnabled !== false，默认开）。 */
     readonly chatTimeLabelEnabled: boolean;
     /** 闪记开关（原 aitNotepadEnabled !== false，默认开）。 */
@@ -32,6 +40,8 @@ export interface PluginSettings {
     readonly aiCompleteSoundEnabled: boolean;
     /** 侧栏收藏面板开关（原 sidebarStarredPlatformSettings[id] !== false，默认开）。 */
     readonly starredPanelEnabled: boolean;
+    /** 从工作区原生列表隐藏已收藏的整段对话。 */
+    readonly hideStarredFromNativeList: boolean;
     /** 公式复制：LaTeX 开关（原 formulaLatexEnabled !== false，默认开）。 */
     readonly formulaLatexEnabled: boolean;
     /** 公式复制：MathML 开关（原 formulaMathMLEnabled === true，默认关）。 */
