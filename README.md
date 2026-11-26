@@ -71,3 +71,10 @@ dsh plugin --profile web update dsh-timeline
 本项目基于 [GPL-3.0-or-later](./LICENSE) 协议开源。
 
 这意味着你可以自由地使用、学习、修改和分发本项目，但基于本项目的衍生作品也必须以相同协议开源，并保留原始版权声明。商用前请确认符合协议要求。
+
+## 许可证与上游
+
+本仓库是上游项目的分支，沿用 **GNU General Public License v3.0（GPL-3.0）**，全文见 [LICENSE](LICENSE)。
+
+GPL-3.0 是强著佐权许可证：本分支及其衍生作品必须同样以 GPL-3.0 发布，
+不能改为 MPL-2.0 或其他许可证。上游出处与改动说明见 [NOTICE](NOTICE)。
