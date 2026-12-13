@@ -55,21 +55,21 @@
   },
   "license": "GPL-3.0-or-later",
   "peerDependencies": {
-    "@deepseek-ai/cordis": "*",
-    "@deepseek-ai/dsh-api-session-controller": "*",
-    "@deepseek-ai/dsh-client-connection": "*",
-    "@deepseek-ai/dsh-client-locale": "*",
-    "@deepseek-ai/dsh-client-store": "*",
-    "@deepseek-ai/dsh-client-ui-chat": "*",
-    "@deepseek-ai/dsh-client-ui-conversation": "*",
-    "@deepseek-ai/dsh-client-ui-input-trigger": "*",
-    "@deepseek-ai/dsh-client-ui-layout": "*",
-    "@deepseek-ai/dsh-client-ui-primitives": "*",
-    "@deepseek-ai/dsh-client-ui-renderer": "*",
-    "@deepseek-ai/dsh-client-ui-settings": "*",
-    "@deepseek-ai/dsh-client-ui-sidebar": "*",
-    "@deepseek-ai/dsh-client-ui-slots": "*",
-    "@deepseek-ai/dsh-client-ui-theme": "*",
+    "@deepseek-ai/cordis": ">=4.0.0",
+    "@deepseek-ai/dsh-api-session-controller": ">=0.1.0",
+    "@deepseek-ai/dsh-client-connection": ">=0.1.0",
+    "@deepseek-ai/dsh-client-locale": ">=0.1.0",
+    "@deepseek-ai/dsh-client-store": ">=0.1.0",
+    "@deepseek-ai/dsh-client-ui-chat": ">=0.1.0",
+    "@deepseek-ai/dsh-client-ui-conversation": ">=0.1.0",
+    "@deepseek-ai/dsh-client-ui-input-trigger": ">=0.1.0",
+    "@deepseek-ai/dsh-client-ui-layout": ">=0.1.0",
+    "@deepseek-ai/dsh-client-ui-primitives": ">=0.1.0",
+    "@deepseek-ai/dsh-client-ui-renderer": ">=0.1.0",
+    "@deepseek-ai/dsh-client-ui-settings": ">=0.1.0",
+    "@deepseek-ai/dsh-client-ui-sidebar": ">=0.1.0",
+    "@deepseek-ai/dsh-client-ui-slots": ">=0.1.0",
+    "@deepseek-ai/dsh-client-ui-theme": ">=0.1.0",
     "react": "^18.2.0"
   },
   "peerDependenciesMeta": {
@@ -113,4 +113,3 @@
     "temml": "^0.13.4"
   }
 }
-
